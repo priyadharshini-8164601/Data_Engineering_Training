@@ -1,0 +1,58 @@
+import pandas as pd
+
+# customers = pd.DataFrame({
+#     "CustomerId": [101, 102, 103, 104, 105, 106],
+#     "CustomerName": [
+#         "Rahul", "Ahmed", "Priya",
+#         "Sneha", "Arjun", "Fatima"
+#     ],
+#     "City": [
+#         "Hyderabad", "Mumbai", "Chennai",
+#         "Bangalore", "Hyderabad", "Pune"
+#     ]
+# })
+
+# customers.to_csv("customers.csv", index=False)
+
+# products = pd.DataFrame({
+#     "ProductId": [1, 2, 3, 4, 5],
+#     "ProductName": [
+#         "Laptop", "Mouse", "Keyboard",
+#         "Monitor", "Headphones"
+#     ],
+#     "Category": [
+#         "Electronics", "Accessories", "Accessories",
+#         "Electronics", "Accessories"
+#     ],
+#     "Price": [65000, 800, 1500, 12000, 2500]
+# })
+
+# products.to_csv("products.csv", index=False)
+
+transactions = pd.DataFrame([
+    [1001, 101, 1, 1, "2026-01-01", "UPI"],
+    [1002, 102, 2, 3, "2026-01-02", "Cash"],
+    [1003, 103, 3, 2, "2026-01-03", "Card"],
+    [1004, 104, 4, 1, "2026-01-04", "UPI"],
+    [1005, 105, 5, 2, "2026-01-05", "cash"],
+    [1006, 101, 2, None, "2026-01-06", "Card"],
+    [1007, 102, 1, 1, "2026-01-07", None],
+    [1008, 103, 4, 2, "2026-01-08", " UPI "],
+    [1009, 104, 3, 3, "2026-01-09", "CARD"],
+    [1010, 105, 2, 5, "2026-01-10", "Cash"],
+    [1011, 101, 5, 2, "2026-01-11", "UPI"],
+    [1012, 102, 3, 1, "2026-01-12", "Card"],
+    [1013, 103, 1, 1, "2026-01-13", "Cash"],
+    [1014, 104, 5, 0, "2026-01-14", "UPI"],
+    [1015, 105, 4, -2, "2026-01-15", "Card"],
+    [1001, 101, 1, 1, "2026-01-01", "UPI"]
+], columns=[
+    "TransactionId",
+    "CustomerId",
+    "ProductId",
+    "Quantity",
+    "TransactionDate",
+    "PaymentMode"
+])
+
+transactions.to_csv("transactions.csv", index=False)
